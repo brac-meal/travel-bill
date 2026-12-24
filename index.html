@@ -10,12 +10,13 @@ button{font:inherit;padding:11px 14px;border:1px solid var(--l);border-radius:10
 .two{display:flex;gap:10px}.two>div{flex:1;min-width:0}.card{background:#fff;border-left:5px solid var(--p);border-radius:8px;padding:12px;margin-top:10px}.card button{padding:6px 10px;margin:8px 6px 0 0;font-size:14px}.amt{float:right;font-weight:800}
 .total{font-size:36px;font-weight:800;color:var(--p)}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid var(--l);padding-bottom:env(safe-area-inset-bottom)}nav button{flex:1;border:0;border-radius:0;padding:10px 2px;font-size:13px}nav span{display:block;font-size:22px}nav .on{color:var(--p);font-weight:700}
-#print{display:none}
-@page{size:A4 portrait;margin:8mm}
-@media print{header,main,nav{display:none}body{background:#fff;color:#000}#print{display:block;width:190mm;margin:auto;font-size:9pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.page{break-after:page}.page:last-child{break-after:auto}table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:.5pt solid #000;padding:1mm;height:7mm;overflow-wrap:anywhere}h2{text-align:center;margin:2mm}
+#print{display:none;width:190mm;margin:auto;font-size:9pt;background:#fff;color:#000}#print.shot{display:block;position:absolute;left:-10000px;top:0}
+#print table{width:100%;border-collapse:collapse;table-layout:fixed}#print td,#print th{border:.5pt solid #000;padding:1mm;height:7mm;overflow-wrap:anywhere}#print h2{text-align:center;margin:2mm}
 .sign{display:flex;justify-content:space-between;margin-top:16mm}.sign div{width:60mm;border-top:1pt solid #000}
-.auth{height:138mm;border:1pt solid #000;margin-bottom:3mm;break-inside:avoid;font-size:10.5pt;display:flex;flex-direction:column}.auth section{border-top:1pt solid #000;padding:2mm 3mm;line-height:2}.auth section:first-child{border:0;flex:1}.row{display:flex;justify-content:space-between;gap:4mm}.row>span{flex:1}}
+.auth{height:136mm;border:1pt solid #000;margin-bottom:3mm;break-inside:avoid;font-size:10.5pt;display:flex;flex-direction:column}.auth section{border-top:1pt solid #000;padding:2mm 3mm;line-height:2}.auth section:first-child{border:0;flex:1}.row{display:flex;justify-content:space-between;gap:4mm}.row>span{flex:1}
+@media screen and (min-width:800px){body{display:flex;flex-direction:column}header{order:-2}nav{position:static;order:-1;border-bottom:1px solid var(--l)}main{max-width:900px;width:100%;padding-bottom:40px}button{cursor:pointer}.card{display:inline-block;vertical-align:top;width:calc(50% - 8px);margin-right:8px}}
+@page{size:A4 portrait;margin:8mm}
+@media print{header,main,nav{display:none}body{background:#fff}#print{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{break-after:page}.page:last-child{break-after:auto}}
 </style></head><body>
 <header><b>Travel Bill</b><span id="who">BRAC field staff</span></header><main id="m"></main><nav id="n"></nav><div id="print"></div>
-<script src="logos.js"></script><script src="app.js"></script></body></html>
+<script src="logos.js"></script><script src="html2canvas.min.js"></script><script src="jspdf.umd.min.js"></script><script src="app.js"></script></body></html>
