@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Travel Bill</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#d6006d">
+<style>
+:root{--p:#d6006d;--i:#24131c;--s:#fbf5f8;--l:#e8d6df}*{box-sizing:border-box}body{margin:0;background:var(--s);color:var(--i);font:16px system-ui,'Noto Sans Bengali',sans-serif}
+header{background:var(--p);color:#fff;padding:calc(14px + env(safe-area-inset-top)) 16px 14px}header b{font-size:22px;display:block}
+main{max-width:600px;margin:auto;padding:12px 12px 110px}label{display:block;font-weight:600;margin:14px 0 5px}
+input,select{width:100%;padding:12px;border:1px solid var(--l);border-radius:10px;font:inherit;background:#fff;color:var(--i)}
+button{font:inherit;padding:11px 14px;border:1px solid var(--l);border-radius:10px;background:#fff;color:var(--i)}button.go{background:var(--p);color:#fff;border-color:var(--p);width:100%;font-weight:700;margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}.chips button{padding:8px 12px;border-radius:30px}.chips .on{background:var(--i);color:#fff}
+.two{display:flex;gap:10px}.two>div{flex:1;min-width:0}.card{background:#fff;border-left:5px solid var(--p);border-radius:8px;padding:12px;margin-top:10px}.card button{padding:6px 10px;margin:8px 6px 0 0;font-size:14px}.amt{float:right;font-weight:800}
+.total{font-size:36px;font-weight:800;color:var(--p)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid var(--l);padding-bottom:env(safe-area-inset-bottom)}nav button{flex:1;border:0;border-radius:0;padding:10px 2px;font-size:13px}nav span{display:block;font-size:22px}nav .on{color:var(--p);font-weight:700}
+#print{display:none}
+@page{size:A4 portrait;margin:8mm}
+@media print{header,main,nav{display:none}body{background:#fff;color:#000}#print{display:block;width:190mm;margin:auto;font-size:9pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{break-after:page}.page:last-child{break-after:auto}table{width:100%;border-collapse:collapse;table-layout:fixed}td,th{border:.5pt solid #000;padding:1mm;height:7mm;overflow-wrap:anywhere}h2{text-align:center;margin:2mm}
+.sign{display:flex;justify-content:space-between;margin-top:16mm}.sign div{width:60mm;border-top:1pt solid #000}
+.auth{height:138mm;border:1pt solid #000;margin-bottom:3mm;break-inside:avoid;font-size:10.5pt;display:flex;flex-direction:column}.auth section{border-top:1pt solid #000;padding:2mm 3mm;line-height:2}.auth section:first-child{border:0;flex:1}.row{display:flex;justify-content:space-between;gap:4mm}.row>span{flex:1}}
+</style></head><body>
+<header><b>Travel Bill</b><span id="who">BRAC field staff</span></header><main id="m"></main><nav id="n"></nav><div id="print"></div>
+<script src="logos.js"></script><script src="app.js"></script></body></html>
