@@ -14,7 +14,7 @@ nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-t
 #print table{width:100%;border-collapse:collapse;table-layout:fixed}#print td,#print th{border:.5pt solid #000;padding:1mm;height:7mm;overflow-wrap:anywhere}#print h2{text-align:center;margin:2mm}
 #print .bill{font-size:8pt}#print .bill td,#print .bill th{height:6mm;padding:.5mm 1mm}#print .bill p{margin:2mm 0}#print .bill .sign{margin-top:10mm}
 .sign{display:flex;justify-content:space-between;margin-top:16mm}.sign div{width:60mm;border-top:1pt solid #000}
-.auth{height:136mm;border:1pt solid #000;margin-bottom:3mm;break-inside:avoid;font-size:10.5pt;display:flex;flex-direction:column}.auth section{border-top:1pt solid #000;padding:2mm 3mm;line-height:2}.auth section:first-child{border:0;flex:1}.row{display:flex;justify-content:space-between;gap:4mm}.row>span{flex:1}
+.auth{position:relative;height:135mm;border:1pt solid #000;margin-bottom:4mm;break-inside:avoid;font-size:10pt;overflow:hidden}
 @media screen and (min-width:800px){body{display:flex;flex-direction:column}header{order:-2}nav{position:static;order:-1;border-bottom:1px solid var(--l)}main{max-width:900px;width:100%;padding-bottom:40px}button{cursor:pointer}.card{display:inline-block;vertical-align:top;width:calc(50% - 8px);margin-right:8px}}
 @page{size:A4 portrait;margin:8mm}
 @media print{header,main,nav{display:none}body{background:#fff}#print{display:block;-webkit-print-color-adjust:exact;print-color-adjust:exact}.page{break-after:page}.page:last-child{break-after:auto}}
